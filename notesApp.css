@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: fangsong;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url('stars_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(160deg, #E6E6FF 0%, #B8B8FF 50%, #8A8AFF 100%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    color: #2a2a5a;
+    padding-top: 3%;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.heading-panel {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.title-wrapper {
+    position: relative;
+    display: inline-block;
+    z-index: 3;
+}
+
+.title-bg {
+    width: 200px;
+    display: block;
+    mix-blend-mode: multiply;
+}
+
+.heading-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: cursive;
+    font-size: 22px;
+    font-weight: 700;
+    color: #2a2a5a;
+    white-space: nowrap;
+    z-index: 4;
+    text-shadow: none;
+}
+
+.heading-flower {
+    width: 70px;
+    margin-right: -15px;
+    transform: rotate(-10deg);
+    z-index: 5;
+    mix-blend-mode: multiply;
+    position: relative;
+}
+
+.container button {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    outline: 0;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-family: cursive;
+    background: linear-gradient(135deg, #3a7bd5, #6aaeff);
+    color: #fff;
+    box-shadow: 0 0 15px rgba(100, 180, 255, 0.5);
+}
+
+.container button img {
+    width: 18px;
+    margin-right: 8px;
+}
+
+button:hover {
+    box-shadow: 0 0 25px rgba(100, 180, 255, 0.8);
+    transform: scale(1.03);
+    transition: all 0.2s ease;
+}
+
+.note-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(184, 222, 255, 0.3);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    color: #2a2a5a;
+}
+
+input, textarea {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(184, 222, 255, 0.4);
+    color: #2a2a5a;
+    border-radius: 10px;
+}
+
+input::placeholder, textarea::placeholder {
+    color: rgba(42, 42, 90, 0.5);
+}
+
+.sticker-bow {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 120px;
+    transform: rotate(-15deg);
+    z-index: 2;
+    mix-blend-mode: multiply;
+    opacity: 0.85;
+}
+
+.sticker-star {
+    position: fixed;
+    bottom: 120px;
+    left: 10px;
+    width: 80px;
+    transform: rotate(10deg);
+    z-index: 2;
+}
+
+.sticker-cat {
+    position: fixed;
+    bottom: 0px;
+    right: 10px;
+    width: 130px;
+    z-index: 2;
+    mix-blend-mode: multiply;
+    opacity: 0.9;
+}
+
+.input-box {
+    display: block;
+    margin: 20px auto;
+    position: relative;
+    width: 80%;
+    max-width: 800px;
+    min-width: 300px;
+    min-height: 300px;
+    background-color: #fff;
+    color: #333;
+    padding: 25px;
+    outline: none;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    font-family: cursive;
+    line-height: 1.5;
+    resize: none;
+    overflow-y: auto;
+    white-space: pre-wrap;
+}
+
+.input-box,
+.input-box * {
+    font-family: cursive !important;
+    font-size: 16px;
+    color: #333;
+}
+
+.input-box img {
+    width: 25px;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    cursor: pointer;
+}
